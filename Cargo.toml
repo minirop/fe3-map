@@ -1,0 +1,10 @@
+[package]
+name = "fe3-map"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fe3-utils = { path = "fe3-utils/" }
+anyhow = { version = "1.0.105", features = ["backtrace"] }
+byteorder = "1.5.0"
+clap = { version = "4.6.10", features = ["derive"] }

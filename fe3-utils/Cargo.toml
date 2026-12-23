@@ -1,0 +1,8 @@
+[package]
+name = "fe3-utils"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+byteorder = "1.5.0"
+image = "0.25.6"
